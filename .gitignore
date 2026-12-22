@@ -1,0 +1,9 @@
+sim/work/
+sim/*.log
+sim/transcript
+sim/vsim.wlf
+results/edges_*.csv
+syn/*
+!syn/*.tcl
+!syn/*.sdc
+__pycache__/
